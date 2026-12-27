@@ -1,3 +1,5 @@
+> **Attribution and status:** This repository packages a well-known tutorial project — the original `detect.py` script is by Mahesh Sawant — together with the pre-trained Caffe age/gender models from that tutorial (trained on the Adience dataset). It is an inference demo using pre-trained weights, not a model trained for this repository, and no accuracy evaluation is included. Kept for reference; see the original tutorial for provenance.
+
 
 
 
